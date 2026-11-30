@@ -222,7 +222,12 @@ inline void deleteFile(String filename) {
     "daily_v4_3.bin", "daily_v4_4.bin",
     "daily_v4_5.bin", "daily_v4_6.bin",
     "daily_v4_7.bin", "daily_v4_8.bin",
-    "sport_v4_1.bin"
+    "sport_v4_1.bin",
+    "daily_v5_1.bin", "daily_v5_2.bin",
+    "daily_v5_3.bin", "daily_v5_4.bin",
+    "sport_v5_1.bin", "sport_v5_2.bin",
+    "sport_v5_3.bin", "sport_v5_4.bin",
+    "sport_v5_5.bin", "sport_v5_6.bin"
   };
 
   bool allowed = false;
