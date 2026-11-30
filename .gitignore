@@ -29,3 +29,15 @@ datasets/**/*.jsonl
 # Temporary files
 *.log
 *.tmp
+
+# Dataset videos and compressed recordings
+datasets/**/*.mp4
+datasets/**/*.mov
+datasets/**/*.avi
+datasets/**/*.mkv
+datasets/**/*.zip
+datasets/**/*.rtf
+datasets/**/*.xlsx
+datasets/**/*.parquet
+datasets/**/*.npy
+datasets/**/*.npz
